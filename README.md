@@ -20,7 +20,7 @@ Users can provide road images, and the underlying object detection model identif
 
 ## 🔍 Damage Categories
 
-The underlying RDD2022 model supports four road damage categories:
+The underlying RoadSight model supports four road damage categories:
 
 | Class | Description |
 |---|---|
@@ -36,7 +36,7 @@ The underlying RDD2022 model supports four road damage categories:
 - Framework: Ultralytics
 - Backend: PyTorch
 - Model weights: Pretrained `best.pt`
-- Dataset: RDD2022 (Road Damage Detection 2022)
+- Dataset: https://huggingface.co/datasets/Prakriti-21/RoadSight_Dataset
 
 ## ⚙️ Technology Stack
 
